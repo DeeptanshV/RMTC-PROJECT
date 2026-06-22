@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7efceea6-c030-4761-882b-cfc408f7e965" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="38ypx600rDIg9exmMK1gXoaMCSh" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.CV_predict.executor": "Run",
+    "Python.app.executor": "Run",
+    "Python.chemical_engineering_weather_fetcher.executor": "Run",
+    "Python.laplacian.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.opencv_model_video.executor": "Run",
+    "Python.power_predict.executor": "Run",
+    "Python.predict model.executor": "Run",
+    "Python.test.executor": "Run",
+    "Python.training_cv.executor": "Run",
+    "Python.weather_fetcher_exact_date.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/deept/Desktop/api",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\deept\Desktop\api" />
+      <recent name="C:\Users\deept\Desktop\api\right" />
+      <recent name="C:\Users\deept\Desktop\api\left" />
+      <recent name="C:\Users\deept\Desktop\api\.venv" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\deept\Desktop\api\app" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="api" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.29346.308" />
+        <option value="bundled-python-sdk-ca5e2b39c7df-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.29346.308" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7efceea6-c030-4761-882b-cfc408f7e965" name="Changes" comment="" />
+      <created>1769781913987</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769781913987</updated>
+      <workItem from="1769781916613" duration="2892000" />
+      <workItem from="1769862783630" duration="206000" />
+      <workItem from="1769919647431" duration="486000" />
+      <workItem from="1769955112049" duration="1413000" />
+      <workItem from="1769967504347" duration="5000" />
+      <workItem from="1770217033332" duration="1629000" />
+      <workItem from="1770306304376" duration="159000" />
+      <workItem from="1770352734589" duration="8000" />
+      <workItem from="1770547559307" duration="1028000" />
+      <workItem from="1770614136963" duration="6000" />
+      <workItem from="1770658304425" duration="7000" />
+      <workItem from="1771559188735" duration="312000" />
+      <workItem from="1771772106711" duration="2000" />
+      <workItem from="1771819071203" duration="12000" />
+      <workItem from="1772530656200" duration="597000" />
+      <workItem from="1773588114788" duration="3633000" />
+      <workItem from="1774619821570" duration="4744000" />
+      <workItem from="1775139666732" duration="3113000" />
+      <workItem from="1775623664860" duration="1869000" />
+      <workItem from="1775664756648" duration="856000" />
+      <workItem from="1775884905187" duration="4704000" />
+      <workItem from="1775925584990" duration="3762000" />
+      <workItem from="1776096769858" duration="651000" />
+      <workItem from="1776444348153" duration="18000" />
+      <workItem from="1776452753930" duration="1891000" />
+      <workItem from="1776500151677" duration="7197000" />
+      <workItem from="1777305937785" duration="7998000" />
+      <workItem from="1777520899141" duration="598000" />
+      <workItem from="1778346036678" duration="972000" />
+      <workItem from="1778387778003" duration="3048000" />
+      <workItem from="1778482568508" duration="2501000" />
+      <workItem from="1778607059999" duration="7105000" />
+      <workItem from="1778819171486" duration="8465000" />
+      <workItem from="1779031735554" duration="37269000" />
+      <workItem from="1779178514901" duration="2110000" />
+      <workItem from="1779794854759" duration="29000" />
+      <workItem from="1779904932985" duration="176000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/api$predict_model.coverage" NAME="predict model Coverage Results" MODIFIED="1778819978898" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/app" />
+    <SUITE FILE_PATH="coverage/api$test.coverage" NAME="test Coverage Results" MODIFIED="1777307128453" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/api$main.coverage" NAME="main Coverage Results" MODIFIED="1769782020677" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/api$CV_predict.coverage" NAME="CV_predict Coverage Results" MODIFIED="1776527338591" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/api$training_cv.coverage" NAME="training_cv Coverage Results" MODIFIED="1777308555807" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/api$opencv_model_video.coverage" NAME="opencv_model_video Coverage Results" MODIFIED="1778819997871" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/app" />
+    <SUITE FILE_PATH="coverage/api$power_predict.coverage" NAME="power_predict Coverage Results" MODIFIED="1779118797726" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/app" />
+    <SUITE FILE_PATH="coverage/api$laplacian.coverage" NAME="laplacian Coverage Results" MODIFIED="1775149980995" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/api$app.coverage" NAME="app Coverage Results" MODIFIED="1779124459155" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/app" />
+    <SUITE FILE_PATH="coverage/api$chemical_engineering_weather_fetcher.coverage" NAME="chemical_engineering_weather_fetcher Coverage Results" MODIFIED="1779074786829" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/app" />
+    <SUITE FILE_PATH="coverage/api$weather_fetcher_exact_date.coverage" NAME="weather_fetcher_exact_date Coverage Results" MODIFIED="1779118175445" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/app" />
+  </component>
+</project>
